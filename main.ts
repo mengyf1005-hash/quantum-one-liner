@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `My quantum computer finished the task before I asked, failed it the moment I checked, and billed me for both. Schrodinger's invoice.`;
+  `My quantum computer finished my task before I asked, failed it the moment I checked, then billed me for both. Schrodinger's invoice.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
